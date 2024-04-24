@@ -15,12 +15,26 @@ Deze functie handelt de Post verzoeken af. Wanneer het een POST ontvangt, wordt 
 
 ![image](https://github.com/JustinPrins98/API-2324/assets/118190801/8d39c058-f5e9-4b3a-bda0-80ec116a3d19)
 
-
 ## Styling
+Deze week begon ik nog wat extra aandacht aan de styling te geven. Ik had mijn hoofdpagina al gestyled met wat flexboxes en een side scroll carrousel.
+
+![image](https://github.com/JustinPrins98/API-2324/assets/118190801/110db162-e8d5-45fb-bb23-528007c5b36f)
+
+Hier heb ik ook gebruik gemaakt van nesting, omdat ik dat zelf leesbaarder vind.
+
+![image](https://github.com/JustinPrins98/API-2324/assets/118190801/6141408e-0d3e-4793-9d2f-1e9f847c163d)
+
+Voor de collectie pagina heb ik een grid gebruikt omdat ik daar eigenlijk te weinig mee werk en het weer een wil gebruiken.
 
 ## Wat zou ik nog willen toevoegen
+Als ik hier langer aan zou mogen doorwerken en mijn server niet steeds crashte had ik nog een paar extra functionaliteiten willen toevoegen.
+- Een mijn favorieten lijst functie met cookies.
+- Nieuw ontwerp qua styling want nu is het nog erg basic.
+- Login pagina
+- Transitie API 
 
 ## Reflectie
+Aan heb begin vond ik dit de meest intimiderende opdracht tot nu toe
 
 ### wat heb ik geleerd
 

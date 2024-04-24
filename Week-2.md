@@ -1,10 +1,19 @@
 # Week 2
 
 ## Wat heb ik gedaan
-Deze week begon ik met het gebruiken van Liquid en tinyhttps. Ik wou meteen gaan starten met data inladen vanuit een API, alleen liep ik al snel overal tegen aan omdat ik niks begreep. Vervolgens kreeg ik van Declan de tips om de documentatie van tinyhttps en Liquid te lezen, dit heb ik dan ook gedaan.
+Deze week begon ik met het gebruiken van Liquid en tinyhttps. Ik wilde meteen gaan starten met data inladen vanuit een API, alleen liep ik al snel overal tegen aan omdat ik niks begreep. Vervolgens kreeg ik van Declan de tips om de documentatie van tinyhttps en Liquid te lezen, dit heb ik dan ook gedaan. Vervolgens heb ik ook een mini samenvatting in mijn wiki geschreven over Liquid en tinyhttps. Ik begreep niet veel van de documenatie maar toch heeft het me een klein beetje geholpen om ten minste de basis wat duidelijker te maken.
 
-Ik begreep niet alles van de documentatie maar toch heeft het me wel een beetje opweg geholpen en zorgde het voor meer duidelijkheid.
-[Afbeelding documentatie Liquid en Tinyhttps]
+![image](https://github.com/JustinPrins98/API-2324/assets/118190801/9b70d747-f912-4e11-b9f5-483eedcecedc)
+
+uitleg code 1
+
+![image](https://github.com/JustinPrins98/API-2324/assets/118190801/e2c66175-91cb-4f73-ac41-271e151506b5)
+
+uitleg code 2
+
+[ Resultaat website ]
+
+
 
 ### Data inladen
 Vervolgens is het me gelukt om een API van TMDBmovies in te laden. Door mij goed in te lezen op de site van TMDBMovies bleek het eignelijk best makkelijk om de API te verbinden, nu moest ik het alleen nog visueel maken. 

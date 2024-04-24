@@ -34,8 +34,10 @@ Als ik hier langer aan zou mogen doorwerken en mijn server niet steeds crashte h
 - Transitie API 
 
 ## Reflectie
-Aan heb begin vond ik dit de meest intimiderende opdracht tot nu toe
+Aan heb begin vond ik dit de meest intimiderende opdracht tot nu toe (met browser tech), aangezien er veel javascript terugkwam en omdat ik niks wist van server side rendering. Uiteindelijk was de opdracht nog best te doen en vond ik het gemakkelijker gaan dan ik dacht, alleen de server die steeds crashte vond ik ontzettend irritant.
 
 ### wat heb ik geleerd
+In de voorgaande vakken kreeg ik vaak als feedback mee dat ik te weinig vragen stel, waardoor ik niet vooruit kwam. Ik denk dat ik tijdens dit vak hier verandering aan heb gebracht en dat ik erg veel vragen heb gesteld om vooruit proberen te komen. Het hele concept server side rendering, werken in de commandline, localhost, .env, node.js, tinyhttps en liquid heb ik allemaal geleerd. Ik weet nu hoe ik data kan ophalen vanuit een API en hoe ik het kan tonen op mijn webpagina, ook kan ik nu een zoekfunctie schrijven
 
 ### Waar had ik moeite mee
+Ik heb nog steeds moeite met de logica in javascript want ik vind het gewoon moeilijk om allemaal te begrijpen en om zelf javascript code te bedenken. Ook vond ik het lastig om out of the box te denken en creatief te zijn omdat ik zo geïntimideerd was van de opdracht. Ik dacht dat het beter zou zijn om mijn creativiteit achterwege te laten en mijzelf iets meer te focussen op de functionaliteiten en API's. 

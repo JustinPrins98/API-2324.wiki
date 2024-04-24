@@ -14,31 +14,28 @@ De code probeert een GET verzoek af te handelen op een route. Dit is een asynchr
 
 De functie 'getMovieDBData' is een asynchrone functie die gegevens van de tmdb movie API ophaalt door een opgegeven URL te gebruiken. Het voegt een API KEY toe aan de URL door een ENV te gebruiken. Het maakt gebruik van de de fetch API om een GET verzoek naar de URL te doen. De response wordt omgezet naar JSON en weergeven als resultaat.
 
-
 ![image](https://github.com/JustinPrins98/API-2324/assets/118190801/af47a465-be97-49fb-9617-eef11c1867e7)
 
-
 ### Header
-Ik begreep eerst niet hoe ik de jpeg's in moest laden. Daarom vroeg ik hulp bij de docenten. Ik maakte dus een fout en probeerde afbeelding uit mijn eigen mapjes in te laden, maar ik moest natuurlijk afbeeldingen vanuit TMDBmovies inladen.
-[Afbeelding Liduid.js]
+Ik begreep eerst niet hoe ik images in moest laden. Daarom vroeg ik hulp bij de docenten. Ik maakte dus een fout en probeerde afbeelding uit mijn eigen mapjes in te laden, maar ik moest natuurlijk afbeeldingen vanuit TMDBmovies inladen. Daarom heb ik een pad in mijn liquid bestand gemaakt die de foto's inlaad.
 
-### Detailpagina
-Ik had wat vragen over het maken van een detailpagina ik wist namelijk nog niet precies hoe ik de data van een bepaalde id moest oproepen om daar vervolgens een detailpagina van te maken. Daarom vroeg ik de docent om hulp. De docent heeft vervolgens mijn server.js wat opgeschoond en overzichtelijker gemaakt. Vervolgens heeft ze uitgelegd wat een .env is en waar dat goed voor is.
-[Afbeelding server.js opgeschoond]
+![image](https://github.com/JustinPrins98/API-2324/assets/118190801/103af0f6-bd10-44de-b5da-06617cefd3b9)
 
 ### .env
-Ik had wat
-[Afbeelding .env] 
+Mijn docent heeft mij uitgelegd wat een .env is. Hierdoor is mijn API-Key niet voor iedereen zichtbaar en kunnen ze bijvoorbeeld niet met mijn API-KEY een DDOS aanval uitvoeren.
+
+![image](https://github.com/JustinPrins98/API-2324/assets/118190801/3e2b01e5-fd1b-49a1-bba6-996e739e7c75)
 
 ## Stijlen
-Het was tijd om al een beetje te gaan stijlen aangezien ik op dit moment de meeste functionaliteiten al redelijk in mijn website heb verwerkt. Deze functionaliteiten zijn de Trending, upcoming movies en de detailpagina's.
+Het was tijd om al een beetje te gaan stijlen aangezien ik op dit moment de meeste functionaliteiten al redelijk in mijn website heb verwerkt. Deze functionaliteiten zijn de Trending, upcoming movies.
 
-Ik heb een horizontal scroll gemaakt voor trending movies en de header gestyled. Aan het stijlen van de detailpagina's moet ik nog beginnen.
-[Afbeelding homepage]
-[Afbeelding detailpagina]
+Ik heb een horizontal scroll gemaakt voor trending movies en de header gestyled.
+
+![image](https://github.com/JustinPrins98/API-2324/assets/118190801/54c3518c-1486-46b2-83fc-b578bd9c388f)
+
 
 ## Wat wil ik volgende week doen?
 In week 3 wil ik de volgende dingen toepassen.
 - Werkende zoekfunctie
 - Collection van alle films
-- Styling van de detailpagina's
+- Detailpagina's

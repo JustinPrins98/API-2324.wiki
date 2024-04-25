@@ -8,10 +8,10 @@ Ik heb geprobeerd in mijzelf in te lezen over Application (class), Middleware (O
 app.use((req, res) => {
   res.send({ query: req.query })
 })
-
-.use((req, res) - is de handler (function)
-app - is de middleware (object)
 ```
+`.use((req, res)` - is de handler (function)
+app - is de middleware (object)
+
 Async Handlers supporten asychronische functies heb geen wat dit in houd.
 
 ### Next
